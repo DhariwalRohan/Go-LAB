@@ -1,3 +1,3 @@
-module inventorymanagment
+// module inventorymanagment
 
-go 1.22
+// go 1.22
